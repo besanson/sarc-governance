@@ -4,7 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sarc-governance"
-version = "0.3.0"
+version = "0.3.2"
+authors = [{ name = "Gaston Besanson" }]
 description = "SARC runtime governance layer for async toolsets — framework-agnostic"
 readme = "README.md"
 license = { text = "Apache-2.0" }

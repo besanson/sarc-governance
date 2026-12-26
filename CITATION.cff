@@ -12,8 +12,8 @@ authors:
     affiliation: "Universidad Torcuato Di Tella"
 repository-code: "https://github.com/besanson/sarc-governance"
 license: Apache-2.0
-version: "0.3.0"
-date-released: "2026-06-10"
+version: "0.3.2"
+date-released: "2026-12-26"
 preferred-citation:
   type: article
   title: "SARC: A Governance-by-Architecture Framework for Agentic AI Systems"
