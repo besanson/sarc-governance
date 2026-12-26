@@ -99,7 +99,8 @@ jobs:
         run: git clone --depth 1 https://github.com/axsaucedo/kaos /tmp/kaos
 
       - name: Install upstream PAIS package (pydantic-ai-server)
-        run: pip install -e /tmp/kaos/pydantic-ai-server
+        # PAIS imports LoggingHandler from the SDK, where it was removed in 1.46.
+        run: pip install -e /tmp/kaos/pydantic-ai-server "opentelemetry-sdk<1.46"
 
       - name: Run upstream PAIS integration tests
         run: SARC_REQUIRE_REAL_PAIS=1 pytest tests/test_pais_integration.py -q
